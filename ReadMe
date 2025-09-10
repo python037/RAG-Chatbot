@@ -2,3 +2,12 @@ Basic RAG CHATBOT
 
 For more tutorials related to RAG check this Git Repo:
 https://github.com/python037/RAG_Basics.git
+
+OBJECT OF THIS ASSIGNMENT:
+Build a miniature RAG-powered document Q&A system that combines: 
+● Document Processing – Upload and chunk documents, create embeddings, store in 
+vector database 
+● LLM Integration – Use OpenAI/Anthropic API/Open Source LLM to answer questions 
+based on document context 
+● Simple Frontend – Basic interface to upload docs and ask questions 
+Timebox: 1 hour total
